@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma Boutique GitHub</title>
+    <style>
+        body { font-family: sans-serif; background: #f4f4f9; display: flex; justify-content: center; padding: 50px; }
+        .product-card { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); width: 300px; text-align: center; }
+        .product-image { width: 100%; border-radius: 8px; }
+        h2 { color: #333; }
+        .price { font-size: 1.5em; color: #6772e5; font-weight: bold; margin: 15px 0; }
+        .buy-button { background: #6772e5; color: white; padding: 12px 24px; text-decoration: none; border-radius: 6px; display: inline-block; transition: 0.3s; }
+        .buy-button:hover { background: #5469d4; }
+    </style>
+</head>
+<body>
+
+    <div class="product-card">
+        <img src="https://via.placeholder.com/250" alt="Produit" class="product-image">
+        <h2>Nom du Produit</h2>
+        <p>Une description courte et vendeuse de votre objet incroyable.</p>
+        <div class="price">29,99 €</div>
+        <a href="VOTRE_LIEN_STRIPE_ICI" class="buy-button">Acheter maintenant</a>
+    </div>
+
+</body>
+</html>
